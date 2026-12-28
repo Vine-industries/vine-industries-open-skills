@@ -1,0 +1,16 @@
+# Vine Industries — Repository development standards
+
+Effective 29 December 2026. Applies to human and AI contributors in this repository. Read this file and applicable nested instructions; obey actual access controls and safety requirements. This file is the repository's working policy, not a grant of access or a distribution licence.
+
+## Authority and workflow
+
+- An owner-authorised task is sufficient authority for its stated scope. Routine read-only inspection, review, audit, local testing with synthetic data, documentation and recording findings in the authorised repository do not require another owner approval or reviewer. Continue safe portions when one part is blocked; record the exact blocker.
+- For authorised implementation use an isolated branch/worktree, confirm the repository, revision, acceptance criteria, environment and push/merge triggers, keep changes focused and preserve concurrent work. Use only authorised non-production environments; verify isolation before running tests or sending data.
+- Run relevant tests and inspect the diff. Record exact revision, commands, results (pass / fail / blocked / not run), risks, next owner, and rollback/forward-fix where applicable. Protect credentials, private data, server-side permissions, accessibility and compatibility. Never claim unrun tests or independent review that did not occur.
+- A second person or AI reviewer is not a blanket prerequisite for routine development, findings, PRs or authorised non-production merges. Independent review is recommended for high-risk changes and remains required where an explicitly applicable release/acceptance plan requires it. Stop on unresolved serious security, privacy or data-integrity risks. Do not waive real required checks or misrepresent self-review.
+- Follow actual branch protection, required PRs, checks and discussion resolution. Never force-push, bypass rules, or merge unless the action is within authority and actual triggers are understood. A merge is not automatically permission to deploy.
+- Obtain explicit scoped release-owner authority before production deployment, production authentication/data/config changes, destructive migrations, app-store submission, public skill publication or commercial release. Material scope or target changes require renewed authority. After authorised releases, verify deployed revision, smoke checks, monitoring and recovery.
+- Optional reusable skills and external references are aids, not universal prerequisites. If an optional skill is absent, follow this self-contained repository policy and proceed. If the task is to review a skill, read its actual pinned source and references; log unavailable files as evidence limitations rather than inventing results. Do not install or change a skill just to perform a review.
+
+## Repository boundaries
+This public repository contains only approved public material. Keep private repositories, internal records, credentials, unpublished packages and commercial release candidates out of this repository. Publishing a new or changed skill requires the maintainer's explicit approval of the exact distribution and licence. Ordinary contribution review and non-release documentation updates do not require a blanket second reviewer. Do not use public issues to report confidential defects; report through an authorised private channel.
